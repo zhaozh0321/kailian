@@ -1,0 +1,139 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "plans": [
+    {
+      "id": "chest",
+      "name": "胸部训练",
+      "area": "胸",
+      "exercises": [
+        {
+          "id": "bench",
+          "name": "平板卧推",
+          "load": "50 kg",
+          "sets": 4,
+          "reps": 8,
+          "rest": 180
+        },
+        {
+          "id": "incline",
+          "name": "上斜卧推",
+          "load": "40 kg",
+          "sets": 3,
+          "reps": 8,
+          "rest": 180
+        },
+        {
+          "id": "dips",
+          "name": "双杠臂屈伸",
+          "sets": 2,
+          "reps": 8,
+          "rest": 180
+        },
+        {
+          "id": "fly",
+          "name": "蝴蝶机夹胸",
+          "sets": 2,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "id": "triceps",
+          "name": "绳索三头下压",
+          "load": "24 kg",
+          "sets": 2,
+          "reps": 12,
+          "rest": 90
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "name": "背部训练",
+      "area": "背",
+      "exercises": [
+        {
+          "id": "pulldown",
+          "name": "高位下拉",
+          "load": "36 kg",
+          "sets": 4,
+          "reps": 10,
+          "rest": 180
+        },
+        {
+          "id": "row",
+          "name": "窄距划船",
+          "load": "42 kg",
+          "sets": 4,
+          "reps": 10,
+          "rest": 180
+        },
+        {
+          "id": "reverse-pulldown",
+          "name": "反手窄距下拉",
+          "load": "42 kg",
+          "sets": 2,
+          "reps": 12,
+          "rest": 180
+        },
+        {
+          "id": "extension",
+          "name": "山羊挺身",
+          "sets": 2,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "id": "curl",
+          "name": "固定器械二头弯举",
+          "sets": 2,
+          "reps": 12,
+          "rest": 90
+        }
+      ]
+    },
+    {
+      "id": "shoulders",
+      "name": "肩部训练",
+      "area": "肩",
+      "exercises": [
+        {
+          "id": "reverse-fly",
+          "name": "反向蝴蝶机",
+          "load": "36 kg",
+          "sets": 2,
+          "reps": 15,
+          "rest": 90,
+          "note": "先练后束，控制回程。"
+        },
+        {
+          "id": "press",
+          "name": "实力推",
+          "load": "30 kg",
+          "sets": 3,
+          "reps": 8,
+          "rest": 180
+        },
+        {
+          "id": "lateral",
+          "name": "侧平举递减组",
+          "sets": 4,
+          "reps": 10,
+          "rest": 120,
+          "drops": [
+            "8 kg",
+            "5 kg",
+            "3 kg"
+          ]
+        },
+        {
+          "id": "y-raise",
+          "name": "Y 举",
+          "sets": 2,
+          "reps": 15,
+          "rest": 90
+        }
+      ]
+    }
+  ]
+}
