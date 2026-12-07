@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 1,
+  "revision": 2,
   "plans": [
     {
       "id": "chest",
@@ -10,7 +10,7 @@
         {
           "id": "bench",
           "name": "平板卧推",
-          "load": "50 kg",
+          "load": "52.5 kg",
           "sets": 4,
           "reps": 8,
           "rest": 180
@@ -38,9 +38,8 @@
           "rest": 90
         },
         {
-          "id": "triceps",
-          "name": "绳索三头下压",
-          "load": "24 kg",
+          "id": "curl",
+          "name": "固定器械二头弯举",
           "sets": 2,
           "reps": 12,
           "rest": 90
@@ -84,8 +83,9 @@
           "rest": 90
         },
         {
-          "id": "curl",
-          "name": "固定器械二头弯举",
+          "id": "triceps",
+          "name": "绳索三头下压",
+          "load": "24 kg",
           "sets": 2,
           "reps": 12,
           "rest": 90
