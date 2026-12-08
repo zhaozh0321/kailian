@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 2,
+  "revision": 3,
   "plans": [
     {
       "id": "chest",
@@ -54,7 +54,7 @@
         {
           "id": "pulldown",
           "name": "高位下拉",
-          "load": "36 kg",
+          "load": "42 kg",
           "sets": 4,
           "reps": 10,
           "rest": 180
@@ -62,7 +62,7 @@
         {
           "id": "row",
           "name": "窄距划船",
-          "load": "42 kg",
+          "load": "51 kg",
           "sets": 4,
           "reps": 10,
           "rest": 180
@@ -70,7 +70,7 @@
         {
           "id": "reverse-pulldown",
           "name": "反手窄距下拉",
-          "load": "42 kg",
+          "load": "51 kg",
           "sets": 2,
           "reps": 12,
           "rest": 180
