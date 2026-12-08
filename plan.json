@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 3,
+  "revision": 4,
   "plans": [
     {
       "id": "chest",
@@ -99,12 +99,11 @@
       "exercises": [
         {
           "id": "reverse-fly",
-          "name": "反向蝴蝶机",
-          "load": "36 kg",
-          "sets": 2,
+          "name": "俯身器械后束飞鸟",
+          "sets": 3,
           "reps": 15,
           "rest": 90,
-          "note": "先练后束，控制回程。"
+          "note": "先练后束；首次选能稳做 15 次、还剩约 2 次余力的重量。"
         },
         {
           "id": "press",
@@ -125,13 +124,6 @@
             "5 kg",
             "3 kg"
           ]
-        },
-        {
-          "id": "y-raise",
-          "name": "Y 举",
-          "sets": 2,
-          "reps": 15,
-          "rest": 90
         }
       ]
     }
