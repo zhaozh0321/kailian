@@ -1,71 +1,38 @@
 {
   "schema": 1,
-  "revision": 4,
+  "revision": 5,
   "plans": [
-    {
-      "id": "chest",
-      "name": "胸部训练",
-      "area": "胸",
-      "exercises": [
-        {
-          "id": "bench",
-          "name": "平板卧推",
-          "load": "52.5 kg",
-          "sets": 4,
-          "reps": 8,
-          "rest": 180
-        },
-        {
-          "id": "incline",
-          "name": "上斜卧推",
-          "load": "40 kg",
-          "sets": 3,
-          "reps": 8,
-          "rest": 180
-        },
-        {
-          "id": "dips",
-          "name": "双杠臂屈伸",
-          "sets": 2,
-          "reps": 8,
-          "rest": 180
-        },
-        {
-          "id": "fly",
-          "name": "蝴蝶机夹胸",
-          "sets": 2,
-          "reps": 12,
-          "rest": 90
-        },
-        {
-          "id": "curl",
-          "name": "固定器械二头弯举",
-          "sets": 2,
-          "reps": 12,
-          "rest": 90
-        }
-      ]
-    },
     {
       "id": "back",
       "name": "背部训练",
       "area": "背",
       "exercises": [
         {
+          "id": "squat-tech",
+          "sets": 2,
+          "reps": 5,
+          "rest": 120,
+          "note": "先用空杠热身。全程同一深度，至少留 4 次余力。腿疲劳时省略。",
+          "name": "轻重量自由深蹲",
+          "load": "60 kg"
+        },
+        {
           "id": "pulldown",
           "name": "高位下拉",
           "load": "42 kg",
-          "sets": 4,
+          "sets": 3,
           "reps": 10,
-          "rest": 180
+          "rest": 120,
+          "note": "每组 8–10 次。固定躯干，不借后仰甩动。"
         },
         {
           "id": "row",
-          "name": "窄距划船",
+          "name": "坐姿窄距划船",
           "load": "51 kg",
-          "sets": 4,
+          "sets": 3,
           "reps": 10,
-          "rest": 180
+          "rest": 120,
+          "note": "每组 8–10 次。回程受控，双肩平稳。"
         },
         {
           "id": "reverse-pulldown",
@@ -73,14 +40,8 @@
           "load": "51 kg",
           "sets": 2,
           "reps": 12,
-          "rest": 180
-        },
-        {
-          "id": "extension",
-          "name": "山羊挺身",
-          "sets": 2,
-          "reps": 12,
-          "rest": 90
+          "rest": 120,
+          "note": "每组 10–12 次。动作变短或手腕不适就降一档。"
         },
         {
           "id": "triceps",
@@ -88,7 +49,8 @@
           "load": "24 kg",
           "sets": 2,
           "reps": 12,
-          "rest": 90
+          "rest": 90,
+          "note": "每组 10–12 次，留 3 次余力，避免影响次日推举。"
         }
       ]
     },
@@ -98,32 +60,101 @@
       "area": "肩",
       "exercises": [
         {
+          "id": "bench-tech",
+          "sets": 2,
+          "reps": 6,
+          "rest": 120,
+          "note": "触胸轻停 1 秒，至少留 4 次余力。用保护杆或请人保护。",
+          "name": "轻重量停顿卧推",
+          "load": "40 kg"
+        },
+        {
           "id": "reverse-fly",
           "name": "俯身器械后束飞鸟",
           "sets": 3,
           "reps": 15,
           "rest": 90,
-          "note": "先练后束；首次选能稳做 15 次、还剩约 2 次余力的重量。"
+          "note": "每组 12–15 次。保持胸部贴垫，回程放慢。"
         },
         {
           "id": "press",
           "name": "实力推",
           "load": "30 kg",
-          "sets": 3,
+          "sets": 2,
           "reps": 8,
-          "rest": 180
+          "rest": 150,
+          "note": "每组 6–8 次，留 2–3 次余力。腰部代偿就降重。"
         },
         {
           "id": "lateral",
+          "name": "哑铃侧平举",
+          "load": "8 kg / 手",
+          "sets": 2,
+          "reps": 12,
+          "rest": 90,
+          "note": "每组 10–12 次。不得借力，必要时改用 5 kg。"
+        },
+        {
+          "id": "lateral-drop",
           "name": "侧平举递减组",
-          "sets": 4,
+          "sets": 1,
           "reps": 10,
-          "rest": 120,
+          "rest": 90,
           "drops": [
             "8 kg",
             "5 kg",
             "3 kg"
-          ]
+          ],
+          "note": "仅最后一轮递减，每档最多 10 次，动作变形即停。时间紧可省略。"
+        }
+      ]
+    },
+    {
+      "id": "chest",
+      "name": "胸部训练",
+      "area": "胸",
+      "exercises": [
+        {
+          "id": "bench",
+          "name": "平板卧推",
+          "load": "50 kg",
+          "sets": 3,
+          "reps": 6,
+          "rest": 210,
+          "note": "从 3×6 逐步到 3×8，留 1–2 次余力。达标后下次加 2.5 kg，从 6 次重启。用保护杆或请人保护。"
+        },
+        {
+          "id": "incline",
+          "name": "上斜卧推",
+          "load": "40 kg",
+          "sets": 2,
+          "reps": 8,
+          "rest": 150,
+          "note": "每组 8–10 次，留 2 次余力。肩前侧不舒服就停。"
+        },
+        {
+          "id": "supported-row",
+          "sets": 2,
+          "reps": 10,
+          "rest": 120,
+          "note": "每组 10–12 次。胸贴垫，选择能留 2 次余力的重量。",
+          "name": "胸托划船"
+        },
+        {
+          "id": "fly",
+          "name": "蝴蝶机夹胸",
+          "sets": 2,
+          "reps": 12,
+          "rest": 90,
+          "note": "每组 12–15 次。只在肩部舒适的范围内夹胸。"
+        },
+        {
+          "id": "curl",
+          "name": "固定器械二头弯举",
+          "sets": 2,
+          "reps": 12,
+          "rest": 90,
+          "note": "每组 10–12 次。上臂贴垫，回程放慢。"
         }
       ]
     }
