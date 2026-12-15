@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 11,
+  "revision": 12,
   "plans": [
     {
       "id": "chest",
@@ -80,8 +80,8 @@
         {
           "id": "back-extension",
           "name": "山羊挺身",
-          "load": "自重",
-          "sets": 2,
+          "load": "10 kg",
+          "sets": 3,
           "reps": 12,
           "rest": 90,
           "note": "以髋为轴，缓慢下放，起身到躯干与腿成一直线即可。每组留 2 次余力。"
