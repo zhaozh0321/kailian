@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 12,
+  "revision": 13,
   "plans": [
     {
       "id": "chest",
@@ -104,7 +104,7 @@
       "exercises": [
         {
           "id": "bench-tech",
-          "sets": 2,
+          "sets": 3,
           "reps": 6,
           "rest": 120,
           "note": "轻触胸部停 1 秒，留至少 4 次余力。这里不跟主卧推一起加重。胸肩未恢复直接略过。用保护杆或请人保护。",
