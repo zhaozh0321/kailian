@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 13,
+  "revision": 14,
   "plans": [
     {
       "id": "chest",
@@ -10,7 +10,7 @@
         {
           "id": "bench",
           "name": "平板卧推",
-          "load": "50 kg",
+          "load": "52.5 kg",
           "sets": 3,
           "reps": 6,
           "rest": 210,
@@ -53,7 +53,7 @@
         {
           "id": "pulldown",
           "name": "高位下拉",
-          "load": "42 kg",
+          "load": "51 kg",
           "sets": 3,
           "reps": 10,
           "rest": 120,
@@ -123,7 +123,7 @@
         {
           "id": "press",
           "name": "实力推",
-          "load": "30 kg",
+          "load": "35 kg",
           "sets": 2,
           "reps": 8,
           "rest": 150,
